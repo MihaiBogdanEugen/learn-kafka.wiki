@@ -1,6 +1,6 @@
 In order to run a Kafka instance, one needs to configure the broker first, and maybe even the ZooKeeper instance as well. 
 
-# Kafka
+## Kafka
 
 Configuration is done by editing the `server.properties` file from `KAFKA_HOME/config/` folder. The most important settings to take care of are:
 - **broker.id** - The id of the broker. This must be set to a unique integer for each broker.
@@ -15,7 +15,7 @@ Some optional settings that can prove useful:
 
 Other advanced scenarios, like a custom log flush policy, or a different number of threads handling I/O may require even more configuration. If this is the case, check the whole list of [settings](https://github.com/apache/kafka/blob/trunk/config/server.properties).
 
-# Zookeeper
+## Zookeeper
 
 Configuration is done by editing the `zookeeper.properties` file from `KAFKA_HOME/config/` folder. The most important settings to take care of are:
 - **dataDir** - The directory where the snapshot is stored.
@@ -24,7 +24,7 @@ Configuration is done by editing the `zookeeper.properties` file from `KAFKA_HOM
 Optionally, one can configure the following as well:
 - maxClientCnxns - Limits the number of concurrent connections (at the socket level) that a single client, identified by IP address, may make to a single member of the ZooKeeper ensemble. This is used to prevent certain classes of DoS attacks, including file descriptor exhaustion. Setting this to 0 or omitting it entirely removes the limit on concurrent connections. Default value is 0.
 
-# Setup
+## Setup
 
 The current samples assume the existance of a 3 Kafka brokers cluster, with the following configuration:
 - first broker, with id #101 listening to 19101: 
