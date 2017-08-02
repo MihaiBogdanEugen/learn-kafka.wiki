@@ -9,9 +9,9 @@ Configuration is done by editing the `server.properties` file from `KAFKA_HOME/c
 - **zookeeper.connect** - Zookeeper connection string. This is a comma separated host:port pairs, each corresponding to a zookeeper server. 
 
 Some optional settings that can prove useful:
-- delete.topic.enable - Switch to enable topic deletion or not, default value is false.
-- num.partitions - The default number of log partitions per topic. More partitions allow greater parallelism for consumption, but this will also result in more files across the brokers. Default value is 1.
-- log.retention.hours - The minimum age of a log file to be eligible for deletion due to age. Default value is 168 hours (one week).
+- **delete.topic.enable** - Switch to enable topic deletion or not, default value is false.
+- **num.partitions** - The default number of log partitions per topic. More partitions allow greater parallelism for consumption, but this will also result in more files across the brokers. Default value is 1.
+- **log.retention.hours** - The minimum age of a log file to be eligible for deletion due to age. Default value is 168 hours (one week).
 
 Other advanced scenarios, like a custom log flush policy, or a different number of threads handling I/O may require even more configuration. If this is the case, check the whole list of [settings](https://github.com/apache/kafka/blob/trunk/config/server.properties).
 
@@ -22,21 +22,21 @@ Configuration is done by editing the `zookeeper.properties` file from `KAFKA_HOM
 - **clientPort** - The port at which the client will connect. Default value is 2181
 
 Optionally, one can configure the following as well:
-- maxClientCnxns - Limits the number of concurrent connections (at the socket level) that a single client, identified by IP address, may make to a single member of the ZooKeeper ensemble. This is used to prevent certain classes of DoS attacks, including file descriptor exhaustion. Setting this to 0 or omitting it entirely removes the limit on concurrent connections. Default value is 0.
+- **maxClientCnxns** - Limits the number of concurrent connections (at the socket level) that a single client, identified by IP address, may make to a single member of the ZooKeeper ensemble. This is used to prevent certain classes of DoS attacks, including file descriptor exhaustion. Setting this to 0 or omitting it entirely removes the limit on concurrent connections. Default value is 0.
 
 ## Setup
 
 The current samples assume the existance of a 3 Kafka brokers cluster (each with a dedicated server.properties file), with the following configuration:
 - first broker, with id #101 listening to 19101: 
-    - broker.id = 101
+    - broker.id=101
     - listeners=PLAINTEXT://:19101
     - log.dirs=/tmp/kafka-19101-logs
 - second broker, with id #102 listening to 19102: 
-    - broker.id = 102
+    - broker.id=102
     - listeners=PLAINTEXT://:19102
     - log.dirs=/tmp/kafka-19102-logs
 - third broker, with id #103 listening to 19103: 
-    - broker.id = 103
+    - broker.id=103
     - listeners=PLAINTEXT://:19103
     - log.dirs=/tmp/kafka-19103-logs
 
