@@ -1,5 +1,5 @@
 - [Home](https://github.com/MihaiBogdanEugen/learning-kafka/wiki)
 - [Prerequisites](https://github.com/MihaiBogdanEugen/learning-kafka/wiki/Prerequisites)
 - [Configuration](https://github.com/MihaiBogdanEugen/learning-kafka/wiki/Configuration)
-- [Starting and stopping](https://github.com/MihaiBogdanEugen/learning-kafka/wiki/Starting-and-stopping)
+- [Starting and Stopping](https://github.com/MihaiBogdanEugen/learning-kafka/wiki/Starting-and-stopping)
 - [Command Line Tools](https://github.com/MihaiBogdanEugen/learning-kafka/wiki/Command-Line-Tools)
