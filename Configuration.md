@@ -26,7 +26,7 @@ Optionally, one can configure the following as well:
 
 ## Setup
 
-The current samples assume the existance of a 3 Kafka brokers cluster, with the following configuration:
+The current samples assume the existance of a 3 Kafka brokers cluster (each with a dedicated server.properties file), with the following configuration:
 - first broker, with id #101 listening to 19101: 
     - broker.id = 101
     - listeners=PLAINTEXT://:19101
@@ -44,4 +44,9 @@ All 3 brokers had the following custom settings:
 - delete.topic.enable=true
 - zookeeper.connect=localhost:2181
 
-Apart of these, everything else (ZooKeeper included) was represented by default values.
+Apart of these, everything else (ZooKeeper included) was represented by default values. 
+
+This repository contains all these details in the config/*.properties files, so it may be simple to move them directly.
+```shell
+cp config/*.properties $KAFKA_HOME/config/
+```
