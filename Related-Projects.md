@@ -1,4 +1,4 @@
-## These are some Apache Kafka related projects one should keep an eye on:
+## These are some Apache Kafka related projects one should keep an eye on
 
 - [Softwaremill's kmq](https://github.com/softwaremill/kmq) - Kafka-based message queue
 - [Yahoo's kafka-manager](https://github.com/yahoo/kafka-manager) - A tool for managing Apache Kafka
