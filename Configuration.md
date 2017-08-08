@@ -50,3 +50,11 @@ This repository contains all these details in the config/*.properties files, so 
 ```shell
 cp config/*.properties $KAFKA_HOME/config/
 ```
+
+## Log Directories
+
+If the above configurations are used, then the following log folders will be created:
+- /tmp/kafka-19101-logs
+- /tmp/kafka-19102-logs
+- /tmp/kafka-19103-logs
+- /tmp/zookeeper/
