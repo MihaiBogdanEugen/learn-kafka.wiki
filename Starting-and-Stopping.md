@@ -33,3 +33,10 @@ $KAFKA_HOME/bin/kafka-server-start.sh $KAFKA_HOME/config/server-103.properties
 ```shell
 $KAFKA_HOME/bin/kafka-server-stop.sh
 ```
+
+## Reset
+In order to reset the current state of any of the components (Zookeeper and Kafka nodes), one must delete the log folders created:
+```shell
+rm -rf /tmp/kafka-*-logs/
+rm -rf /tmp/zookeeper/
+```
